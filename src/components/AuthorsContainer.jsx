@@ -23,7 +23,7 @@ const AuthorsContainer = ({ authors }) => {
               delay: 2500,
               disableOnInteraction: false,
             }}
-            navigation={true}
+            navigation={{ addIcons: false }}
             breakpoints={{
               640: {
                 slidesPerView: 2,
