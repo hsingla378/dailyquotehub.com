@@ -20,7 +20,7 @@
     "express-mongo-sanitize": "^2.2.0",
     "image-conversion": "^2.1.1",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.1.0",
+    "mongoose": "^8.24.14",
     "mongoose-slug-generator": "^1.0.4",
     "multer": "^2.5.0",
     "nanoid": "^5.0.4",
